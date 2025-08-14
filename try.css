@@ -1,0 +1,39 @@
+h1 {
+  animation: changeColor 10s infinite alternate-reverse;
+}
+
+@keyframes changeColor {
+  0% {
+    background-color: blue;
+  }
+  10% {
+    background-color: rgb(76, 76, 153);
+  }
+  20% {
+    background-color: rgb(119, 29, 100);
+  }
+  30% {
+    background-color: rgb(152, 17, 17);
+  }
+  40% {
+    background-color: rgb(200, 225, 9);
+  }
+  50% {
+    background-color: rgb(17, 187, 46);
+  }
+  60% {
+    background-color: rgb(10, 167, 76);
+  }
+  70% {
+    background-color: rgb(178, 61, 11);
+  }
+  80% {
+    background-color: rgb(134, 20, 63);
+  }
+  90% {
+    background-color: rgb(58, 58, 100);
+  }
+  100% {
+    background-color: rgb(205, 79, 79);
+  }
+}
